@@ -1,0 +1,40 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (mantém .env.example no repositório)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cobertura de testes e caches
+coverage/
+.nyc_output/
+.eslintcache
+.cache/
+
+# Builds e arquivos temporários
+dist/
+build/
+tmp/
+temp/
+*.tmp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
