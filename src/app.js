@@ -1,4 +1,5 @@
 import express from 'express';
+import cors from 'cors';
 import swaggerUi from 'swagger-ui-express';
 import { swaggerDocument } from './config/swagger.js';
 import jogadorRoutes from './routes/jogadorRoutes.js';
@@ -8,6 +9,7 @@ import relatorioRoutes from './routes/relatorioRoutes.js';
 import { errorHandler } from './middlewares/errorHandler.js';
 
 const app = express();
+app.use(cors());
 app.use(express.json());
 
 // Documentação Swagger
